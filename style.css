@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Roboto", sans-serif;
+ 
+}
+.main {
+    width: 100%;
+    display: flex;
+    margin-left: 1rem;
+    margin-bottom: 0px;
+
+}
+hr {
+    width: 90%;
+}
+.sidebar {
+    width: 18%;
+    /* background-color: aqua; */
+    overflow: scroll;
+    margin-top: 6rem;
+}
+.home-section .logo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+    
+
+
+
+.main-content {
+    width: 100%;
+    /* height: 100vh; */
+    /* background-color: orange; */
+
+}
+.home-short {
+    width: 100%;
+
+    border-radius: 1rem;
+
+    /* margin-top: 0.6rem; */
+    padding: 0.5rem 0rem 0.5rem 0rem;
+    margin-bottom: 0.2rem;
+    
+}
+.home-short a:hover {
+    opacity: 0.7;
+}
+.home-short:hover {
+     background-color:#F2F2F2;
+}
+.home-short a{
+    text-decoration: none;
+    color: black;
+    margin-left: 0.5rem;
+    font-size: 0.85rem;
+    
+}
+.home-short i {
+    margin-left: 0.5rem;
+    font-size: 1.2rem;
+    /* color: red; */
+}
+.home-short img {
+    width: 2rem;
+    height: 1.5rem;
+    margin-left: 0.5rem;
+}
+/* subscriptions  */
+.subscription {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding-left: 1rem;
+}
+.subscription div {
+    margin-bottom: 1rem;
+}
+.subscription img{
+width: 1.5rem;
+height: 1.5rem;
+border-radius: 50%;
+margin-right: 0.5rem;
+}
+.subscription a {
+    padding-bottom: 0.5rem;
+    text-decoration: none;
+    color: black;
+    opacity: 0.7;
+    font-size: 0.85rem;
+    
+}
